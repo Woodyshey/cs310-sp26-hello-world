@@ -1,6 +1,6 @@
 /**
  *
- * @author Your Name
+ * @author Omotoye Raji
  */
 
 public class Class2 {
